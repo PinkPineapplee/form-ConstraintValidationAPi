@@ -1,0 +1,1 @@
+// create a function that allows 8 digits or more with symbols, numbers and letters
