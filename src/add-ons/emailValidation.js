@@ -1,1 +1,1 @@
-//. write a function that checks email input match the email guidelines provided,
+// write a function that checks email input match the email guidelines provided.
