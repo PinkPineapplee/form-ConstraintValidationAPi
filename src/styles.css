@@ -1,8 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined');
-@import url("add-ons/StockCake-vectorize_svg-10000934033.svg");
+
 body {
   margin: 0;
   padding: 0;
+  background-color: blue;
 }
 
 .material-symbols-outlined {
@@ -14,8 +15,24 @@ body {
 }
 
 .page-layout{
-  background-image: url(add-ons/StockCake-vectorize_svg-10000934033.svg);
+  background-image: url(./add-ons/background.svg);
+  background-repeat: no-repeat;
+  background-size:  100% 100%;
   height: 100vh;
-  width: 100vh;
+  width: 100vw;
   background-color: blueviolet;
+  border: black 1px solid;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  margin: none;
+}
+
+footer{
+  background-color: white;
+  width: 100vw;
+  height: 10vh;
+  opacity: .30;
+  text-align: center;
+
 }
