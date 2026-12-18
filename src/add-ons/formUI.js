@@ -1,4 +1,4 @@
-import countryList from "./add-ons/countryValidation.js";
+import {countryNames} from "./countryValidation.js";
 
 
 
@@ -8,7 +8,7 @@ function createFormUI(){
     const formDiv = document.createElement("div");
     const form = document.createElement("form");
     form.className = "form-Val";
-    form.setAttribute("novalidate");
+    form.setAttribute("novalidate","true");
     form.setAttribute("method","POST");
 
    //Email components
@@ -35,7 +35,7 @@ function createFormUI(){
     let countryOptions = document.createElement("option");
           
 
-      let options = [...countryList];   
+      let options = [...countryNames];   
       
       countryOptions.names = options;
 

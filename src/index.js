@@ -1,5 +1,6 @@
 // index.js
-import createFormUI from "/formUI.js";
+import {createFormUI} from "./add-ons/formUI.js";
+
 createFormUI();
 
 const div = document.querySelector(".page-layout");
