@@ -5,6 +5,7 @@ import './styles.css';
 createFormUI();
 
 const div = document.querySelector(".page-layout");
-  const img = document.createElement("img");
-    img.src ="./add-ons/StockCake-vectorize_svg-10000934033.svg";
-    div.backGroundImage = img;
+  const formDiv = document.createElement("div");
+  formDiv.className= "formDiv";
+  formDiv.append(createFormUI())
+   div.append(formDiv);

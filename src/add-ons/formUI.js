@@ -30,8 +30,9 @@ function createFormUI(){
     countryLabel.textContent = "Country: " ;
 
     const countrySelect = document.createElement("select");
-    countryInput.name = "country";
+   
     const countryInput = document.createElement("input");
+     countryInput.name = "country";
     countryInput.type = "text";
     countryInput.placeholder = "japan";
 
