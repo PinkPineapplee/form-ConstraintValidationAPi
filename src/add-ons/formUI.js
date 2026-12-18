@@ -1,10 +1,16 @@
+import countryList from "./add-ons/countryValidation.js";
+
+
+
 //Create function to make ui for form
 function createFormUI(){
+
     const formDiv = document.createElement("div");
     const form = document.createElement("form");
     form.className = "form-Val";
     form.setAttribute("novalidate");
     form.setAttribute("method","POST");
+
    //Email components
     const container = document.createElement("fieldset");
     const emailLabel = document.createElement("label");
@@ -26,7 +32,13 @@ function createFormUI(){
     countryInput.type = "text";
     countryInput.placeholder = "japan";
 
-    const countryOptions = document.createElement("option");
+    let countryOptions = document.createElement("option");
+          
+
+      let options = [...countryList];   
+      
+      countryOptions.names = options;
+
 
 //postal code components
  const container2 = document.createElement("fieldset");
