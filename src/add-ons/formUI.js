@@ -1,9 +1,12 @@
-import {countryNames} from "./countryValidation.js";
+import {getAllCountryNames} from "./countryValidation.js";
+
 
 
 
 //Create function to make ui for form
 function createFormUI(){
+
+    console.log("i am form.js");
 
     const formDiv = document.createElement("div");
     const form = document.createElement("form");
@@ -35,7 +38,7 @@ function createFormUI(){
     let countryOptions = document.createElement("option");
           
 
-      let options = [...countryNames];   
+      let options = [getAllCountryNames()];   
       
       countryOptions.names = options;
 
